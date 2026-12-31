@@ -1,3 +1,4 @@
+<img width="2554" height="1183" alt="review" src="https://github.com/user-attachments/assets/daa31d6d-23c6-4a4c-93a1-bedec9bcf3ab" />
 # GSM Atlas — Offline GSM-1800 Network Planning Tool
 
 An offline, single-file web application for frequency-territorial planning of GSM-1800 cellular networks, created to help junior Telematics students at KSTU named after I. Razzakov (Kyrgyz-German Technical Institute) build and adjust coverage maps faster and with fewer manual drafting errors.
