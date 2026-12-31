@@ -3,8 +3,8 @@
 An offline, single-file web application for frequency-territorial planning of GSM-1800 cellular networks, created to help junior Telematics students at KSTU named after I. Razzakov (Kyrgyz-German Technical Institute) build and adjust coverage maps faster and with fewer manual drafting errors.
 
 - **Live Demo:** [Открыть GSM Atlas](https://bndixh.github.io/gsm-atlas/)
-- **Engineering Report:** [Download Report (PDF)](docs/Nuernberg_Plan_Report.pdf)
-- **Reference A3 Map:** [View A3 Map (PDF)](docs/Nuernberg_Map_A3.pdf)
+- **Engineering Report:** [Download Report (PDF)](docs/Nuernberg_Plan_29.docx)
+- **Reference A3 Map:** [View A3 Map (PDF)](docs/Нюрнберг_GSM-1800_A3.pdf)
 
 ## Why This Project Exists
 
@@ -52,4 +52,4 @@ Enable **Settings → Pages → Deploy from branch** (`main` / `/ (root)`) to la
 
 ## License
 
-This project is licensed under the [MIT License](LICENSE).
+This project is licensed under the [MIT License](license).
